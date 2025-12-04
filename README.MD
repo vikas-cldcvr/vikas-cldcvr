@@ -1,6 +1,6 @@
 # 💫 Vikas Awaghade
 
-### Principal Frontend Developer | UI Architect | JavaScript Engineer
+### Principal Frontend/UI Engineer
 
 🚀 Crafting Scalable, Performant & Elegant User Interfaces
 

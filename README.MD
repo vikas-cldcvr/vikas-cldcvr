@@ -10,7 +10,6 @@ I’m a results-driven **UI / Front-End Developer with 15+ years of experience**
 
 ## 🔥 About Me
 
-- 💼 **Principal Front-End Developer @ DataBahn.ai**
 - 🧩 Expert in **framework-agnostic component libraries**, **data visualizations**, and **large-scale UI systems**
 - ⚡ Strong in **JavaScript, TypeScript, React, Vue, Lit, D3, Angular**
 - 🎨 Passionate about UI/UX, performance tuning & frontend architecture
@@ -36,7 +35,7 @@ I’m a results-driven **UI / Front-End Developer with 15+ years of experience**
 
 ## 🏢 Professional Experience
 
-### 🔹 **Principal Front-End Developer — DataBahn.ai (2025–Present)**
+### 🔹 **Principal Front-End Developer — DataBahn.ai (2025–2025)**
 
 - Built reusable component systems improving delivery efficiency **30%**
 - Migrated Yarn → Bun, introduced Vite & SCSS, optimized Docker (↓ build time **40%**)

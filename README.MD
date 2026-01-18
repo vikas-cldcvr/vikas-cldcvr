@@ -1,83 +1,135 @@
-# 💫 Vikas Awaghade
+# 👋 Hi, I’m Vikas Awaghade
 
-### Principal Frontend/UI Engineer
+🚀 **Principal / Staff Frontend Developer** with **15+ years of experience** building enterprise-grade, data-intensive web applications and scalable UI platforms.
 
-🚀 Crafting Scalable, Performant & Elegant User Interfaces
-
-I’m a results-driven **UI / Front-End Developer with 15+ years of experience**, specializing in building high-performance, scalable, and reusable UI systems. I architect frontend solutions, design modern component libraries, and build polished user experiences across enterprise platforms.
+I specialize in **frontend architecture**, **design systems**, **complex data visualizations**, and **performance-optimized UI frameworks** for SaaS and enterprise products.
 
 ---
 
-## 🔥 About Me
+## 🧠 What I Do Best
 
-- 🧩 Expert in **framework-agnostic component libraries**, **data visualizations**, and **large-scale UI systems**
-- ⚡ Strong in **JavaScript, TypeScript, React, Vue, Lit, D3, Angular**
-- 🎨 Passionate about UI/UX, performance tuning & frontend architecture
-- 🧠 Known for writing clean, reusable, testable, scalable code
-- 👨‍🏫 Mentor teams on UI standards, accessibility & modern practices
-- 📍 Based in Pune, India
+- 🏗️ Frontend & UI Architecture for large-scale applications  
+- 🎨 Design Systems & Component Libraries (framework-agnostic & React-based)  
+- 📊 Data-heavy UI Engineering & Visualizations  
+- ⚡ Performance Optimization & Modern Tooling  
+- 👥 Technical Leadership, Mentorship & DX Improvements  
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages & Core**
-`JavaScript` · `TypeScript` · `HTML` · `CSS` · `SCSS`
+### **Languages & Frameworks**
+- JavaScript (ES6+), TypeScript  
+- React, Vue.js, Angular, Lit Elements  
+- HTML5, CSS3, SCSS  
 
-**Frameworks & Libraries**
-`React` · `Vue` · `Angular` · `Lit Elements` · `D3` · `StorybookJS` · `Bootstrap` · `jQuery`
+### **UI Architecture & Systems**
+- Design Systems, Component Libraries  
+- Mono-repos, Micro-frontends  
+- Schema-driven UI, Reusable Components  
+- Accessibility (WCAG), Cross-browser support  
 
-**Architecture & Tools**
-`Component Libraries` · `Performance Optimization` · `UI/UX Design`
-`Vite` · `Bun` · `Webpack` · `Docker` · `Zod` · `AG Grid`
+### **Data Visualization**
+- D3.js, AG Grid  
+- DAG & Lineage Graphs  
+- Time-series Dashboards  
+- Infinite Scroll & Virtualized Tables  
+
+### **Performance & Tooling**
+- Vite, Bun, pnpm  
+- CI/CD Pipelines, Docker  
+- Build & Bundle Optimization  
+- Linting & Code Quality Automation  
+
+### **Developer Experience**
+- Storybook, Design Tokens  
+- UI Documentation  
+- Testing-friendly Architecture  
+- Code Reviews & Mentoring  
 
 ---
 
 ## 🏢 Professional Experience
 
-### 🔹 **Principal Front-End Developer — DataBahn.ai (2025–2025)**
+### **Principal Frontend Developer** — *DataBahn.ai*  
+**Mar 2025 – Dec 2025**
 
-- Built reusable component systems improving delivery efficiency **30%**
-- Migrated Yarn → Bun, introduced Vite & SCSS, optimized Docker (↓ build time **40%**)
-- Designed pipeline visualization for event flow debugging
-- Built dynamic form renderer with Zod (↓ form errors **35%**)
-- Integrated AG Grid with infinite scroll & lazy loading
-- Defined frontend architecture & mentored developers
+- Owned frontend architecture for a data pipeline & observability SaaS platform  
+- Built reusable UI foundations enabling faster, predictable feature delivery  
+- Reduced build times via modern tooling (Bun, Vite, optimized Docker workflows)  
+- Designed interactive pipeline visualizations to reduce debugging time  
+- Built high-performance data grids using AG Grid with lazy loading & filtering  
+- Created advanced D3 visualizations (including hexagonal honeycomb layouts)  
+- Implemented schema-driven dynamic forms with Zod validation  
+- Mentored engineers and set frontend performance & quality standards  
 
-### 🔹 **Senior Software Engineer — The Non-Functional Co. (2024–2025)**
+---
 
-- Auto-rendered architecture diagrams from IaC/Terraform (↑ accuracy 50%)
-- Built VSCode-style file explorer (↑ workflow speed 30%)
-- Contributed to the _Flow UI Library_ for consistent design
+### **Senior Software Engineer** — *The Non-Functional Co.* (Remote)  
+**Aug 2024 – Feb 2025**
 
-### 🔹 **Lead UI Developer — Ollion (2020–2024)**
+- Built schema-based architecture visualizations from Terraform (IaC)  
+- Designed VSCode-style file explorer UI for complex project structures  
+- Delivered reusable UI components improving internal developer workflows  
 
-- Built a framework-agnostic Lit + D3 UI component library
-- Developed a VSCode plugin improving developer productivity 35%
-- Standardized UI with reusable Vue libraries (↓ design rework 40%)
-- Built lineage, DAG & timeseries visualizations
+---
 
-### 🔹 **Senior Software Engineer — Securonix (2011–2020)**
+### **Lead UI Developer** — *Ollion (formerly CloudCover)*  
+**Jun 2020 – Jul 2024**
 
-- Built modules for SIEM platforms improving workflow efficiency 30%
-- Led UI development for SnyprEye monitoring dashboard (↑ response 40%)
-- Modernized AngularJS → Angular 7+
-- Implemented dashboards for anomaly detection
+- Led framework-agnostic design system using Lit Elements & D3  
+- Built advanced visualizations (DAGs, lineage graphs, dashboards)  
+- Established frontend governance for performance & accessibility  
+- Mentored engineers and elevated UI quality across teams  
+
+---
+
+### **Senior Software Engineer** — *Securonix India Pvt Ltd*  
+**May 2011 – Jun 2020**
+
+- Built enterprise-scale SIEM & security analytics UIs  
+- Delivered configuration wizards, schedulers, dashboards & alerting systems  
+- Owned **SnyprEye**, a real-time monitoring & observability dashboard  
+- Migrated legacy AngularJS apps to modern Angular (7+)  
+
+---
+
+## 📦 Notable Products
+
+- **DataHighway**  
+  Enterprise data ingestion platform (React, TypeScript, AG Grid, D3)
+
+- **Flow UI Library**  
+  Framework-agnostic UI & visualization component library
+
+- **SnyprEye**  
+  Real-time monitoring & observability dashboard for SIEM platforms
+
+---
 
 ## 🎓 Education
 
-**B.E. in Information Technology**
-Walchand Institute Of Technology (2006–2010)
+**B.E. in Information Technology**  
+Walchand Institute of Technology (2006 – 2010)
+
+---
+
+## 🌱 Interests & Focus Areas
+
+- Scalable UI Platforms  
+- Design Systems as Products  
+- Frontend Performance & DX  
+- Accessibility Advocacy  
+- Technical Mentorship & Architecture Ownership  
 
 ---
 
 ## 📫 Connect With Me
 
-- **Email:** vikasawaghade@gmail.com
-- **GitHub:** https://github.com/vikas-cldcvr
+- 💻 GitHub: https://github.com/vikas-cldcvr  
+- 💼 LinkedIn: https://www.linkedin.com/in/vikas-awaghade-25908b26  
+- 📧 Email: vikasawaghade@gmail.com  
 
 ---
 
-## ⭐ If you like my work, consider giving a star to my repositories!
-
-Your support keeps me building more awesome UI tools and libraries 🚀
+⭐ *Open to Principal / Staff Frontend Engineer & UI Architect opportunities*
